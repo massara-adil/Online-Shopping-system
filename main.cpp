@@ -1,4 +1,3 @@
-
 #include <iostream>
 #include <vector>
 #include <string>
@@ -254,10 +253,6 @@ int main() {
     ShoppingCart cart;
 
     int choice;
-
-    cout << "==================================" << endl;
-    cout << "       EASY SHOP ONLINE STORE     " << endl;
-    cout << "==================================" << endl;
 
     do {
 
